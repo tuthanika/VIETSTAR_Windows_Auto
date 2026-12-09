@@ -43,3 +43,4 @@
 | 2026-12-09 | 10-32 | 1 | 18:40:56 | en-ru_windows_10_version_22h2_with_update_19045.7940_aio_32in1_x86_v26.12.08_by_adguard.iso | VIETSTAR_windows_10_version_22h2_19045.7940_aio_32in1_x86_v26.12.08_09-12-2026.iso |
 | 2026-12-09 | 10-64 | 1 | 18:53:45 | en-ru_windows_10_version_22h2_with_update_19045.7940_aio_32in1_x64_v26.12.08_by_adguard.iso | VIETSTAR_windows_10_version_22h2_19045.7940_aio_32in1_x64_v26.12.08_09-12-2026.iso |
 | 2026-12-09 | 11-64 | 1 | 19:09:24 | en-ru_windows_11_version_26h2_with_update_26300.10248_aio_38in1_x64_v26.12.08_by_adguard.iso | VIETSTAR_windows_11_version_26h2_26300.10248_aio_38in1_x64_v26.12.08_09-12-2026.iso |
+| 2026-12-09 | 11-64-ltsc | 1 | 20:35:02 | en-ru_windows_11_enterprise_ltsc_2024_with_update_26100.10248_aio_8in1_x64_v26.12.08_by_adguard.iso | VIETSTAR_windows_11_enterprise_ltsc_2024_26100.10248_aio_8in1_x64_v26.12.08_09-12-2026.iso |
